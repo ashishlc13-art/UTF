@@ -1,1 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Report: Dimag Ghochne Manche</title>
+    <style>
+        :root {
+            --primary-purple: #9b51e0;
+            --primary-pink: #f06292;
+            --primary-red: #ff5252;
+            --dark-text: #2d3436;
+            --light-bg: #f9f9f9;
+            --border-color: #dfe6e9;
+        }
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-text);
+            background-color: #e0e0e0;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        .report-container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 60px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        /* Header Styling */
+        header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary-purple);
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            max-width: 200px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            margin: 10px 0;
+            color: var(--primary-purple);
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .meta-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #636e72;
+        }
+
+        .meta-item strong { color: var(--dark-text); }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            border-left: 5px solid var(--primary-pink);
+            padding-left: 15px;
+            color: var(--primary-pink);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.95rem;
+        }
+
+        th {
+            background-color: var(--primary-purple);
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        tr:nth-child(even) { background-color: #fcfcfc; }
+        
+        .total-row {
+            font-weight: bold;
+            background-color: #f1f2f6 !important;
+            color: var(--primary-red);
+        }
+
+        /* List Styling */
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .strategy-card {
+            background: var(--light-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 3px solid var(--primary-red);
+        }
+
+        .strategy-card h4 {
+            margin-top: 0;
+            color: var(--primary-red);
+        }
+
+        /* Links/Appendix */
+        .appendix-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .appendix-list li a {
+            text-decoration: none;
+            color: #0984e3;
+            font-size: 0.85rem;
+            transition: 0.3s;
+        }
+
+        .appendix-list li a:hover { text-decoration: underline; }
+
+        @media print {
+            body { background: white; padding: 0; }
+            .report-container { box-shadow: none; border: none; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="report-container">
+    <header>
+        <!-- Place your logo here -->
+        <img src="logo.jpg" alt="DGO Logo" class="logo">
+        <h1>Project Report</h1>
+        <div class="meta-info">
+            <div class="meta-item"><strong>Project:</strong> Dimag Ghochne Manche</div>
+            <div class="meta-item"><strong>Lead:</strong> Aashish Lamichhane</div>
+            <div class="meta-item"><strong>Partners:</strong> D Go x Ujwal Thapa Foundation</div>
+            <div class="meta-item"><strong>Date:</strong> April 2026</div>
+        </div>
+    </header>
+
+    <section id="summary">
+        <h2>1. Executive Summary</h2>
+        <p>Following the strategic partnership with the <strong>Ujwal Thapa Foundation</strong>, our team led the end-to-end branding, marketing, and distribution of the 1-hour and 50-minute documentary <em>Dimag Ghochne Manche</em>. This project served as the Soft Launch for D Go’s new Logo and Name, positioning the platform as a socially responsible leader in the Nepali OTT space.</p>
+        <p>Through professional coordination, we achieved massive visibility across 16 media outlets with <strong>Zero Marketing Spend</strong>, effectively saving the company significant capital while building high brand equity.</p>
+    </section>
+
+    <section id="branding">
+        <h2>2. Strategic Branding & Creative Execution</h2>
+        <p>The campaign was built on three professional pillars:</p>
+        <ul>
+            <li><strong>Visual Identity:</strong> Partnered with the BLQ team to produce high-quality social media assets that introduced the new D Go branding.</li>
+            <li><strong>Engagement:</strong> Produced and distributed 5 targeted video clips highlighting the documentary’s core message to drive organic sharing.</li>
+            <li><strong>Editorial PR:</strong> Drafted and distributed a nationwide press release focusing on "Reality over Pranks," securing organic news slots instead of paid advertisements.</li>
+        </ul>
+    </section>
+
+    <section id="financials">
+        <h2>3. Financial Performance & Value Audit</h2>
+        <p>This table represents the <strong>Earned Media Value (EMV)</strong>—the estimated cost saved through internal relationship management.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Description</th>
+                    <th>Market Rate (Est.)</th>
+                    <th>D Go Cost</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Top-Tier Portals</td>
+                    <td>Setopati, Onlinekhabar, Nagarik News</td>
+                    <td>NPR 85,000</td>
+                    <td>NPR 0</td>
+                </tr>
+                <tr>
+                    <td>Social Authority</td>
+                    <td>Routine of Nepal Banda (RONB)</td>
+                    <td>NPR 65,000</td>
+                    <td>NPR 0</td>
+                </tr>
+                <tr>
+                    <td>Mainstream News</td>
+                    <td>5 articles (Baahrakhari, Lokaantar, etc.)</td>
+                    <td>NPR 75,000</td>
+                    <td>NPR 0</td>
+                </tr>
+                <tr>
+                    <td>Tech & Business</td>
+                    <td>7 features (Techpana, Bizpati, etc.)</td>
+                    <td>NPR 55,000</td>
+                    <td>NPR 0</td>
+                </tr>
+                <tr>
+                    <td>Creative Assets</td>
+                    <td>Distribution of 5 BLQ-designed clips</td>
+                    <td>NPR 20,000</td>
+                    <td>NPR 0</td>
+                </tr>
+                <tr class="total-row">
+                    <td colspan="2">TOTAL ESTIMATED VALUE SECURED</td>
+                    <td>NPR 3,00,000</td>
+                    <td>NPR 0</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="diaspora">
+        <h2>4. Global Diaspora Strategy</h2>
+        <div class="strategy-grid">
+            <div class="strategy-card">
+                <h4>Credibility</h4>
+                <p>Utilizing 16 verified news links to prove the documentary's importance to international audiences.</p>
+            </div>
+            <div class="strategy-card">
+                <h4>Impact</h4>
+                <p>Highlighting that viewership directly supports the Ujwal Thapa Foundation’s legacy.</p>
+            </div>
+            <div class="strategy-card">
+                <h4>Access</h4>
+                <p>Leveraging the D Go OTT platform to provide a seamless viewing experience in USA, Australia, and Europe.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="appendix">
+        <h2>5. Media Coverage Appendix</h2>
+        <ul class="appendix-list">
+            <li><a href="#">Setopati: Read Article</a></li>
+            <li><a href="#">Onlinekhabar: Read Article</a></li>
+            <li><a href="#">Online Pana: Read Article</a></li>
+            <li><a href="#">Nepal Khabar: Read Article</a></li>
+            <li><a href="#">Artapana: Read Article</a></li>
+            <li><a href="#">Arthapath: Read Article</a></li>
+            <li><a href="#">Artha Chautari: Read Article</a></li>
+            <li><a href="#">ICT Frame: Read Article</a></li>
+            <li><a href="#">Baahrakhari: Read Article</a></li>
+            <li><a href="#">Breaknlinks: Read Article</a></li>
+            <li><a href="#">Bizpati: Read Article</a></li>
+            <li><a href="#">Techpana: Read Article</a></li>
+            <li><a href="#">Nagarik News: Read Article</a></li>
+            <li><a href="#">RONB: View Post</a></li>
+            <li><a href="#">Lokaantar: Read Article</a></li>
+            <li><a href="#">Online Pana (FB): View Post</a></li>
+        </ul>
+    </section>
+</div>
+
+</body>
+</html>
